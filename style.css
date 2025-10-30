@@ -1,0 +1,48 @@
+header{
+    background-color: aqua;
+    height: 60px;
+    box-sizing: border-box;
+    text-align: center;
+
+}
+
+.one{
+    background-color: rgb(101, 74, 74);
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 1px rgba(0,0,0,0.1);
+}
+img{
+    width: 150px;
+    height: 150px;
+    margin: 10px 0;
+    border-radius: 50%;
+}
+
+.two{
+    background-color: #96bda6;
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+section, div{
+    text-align: center;
+}
+
+form{
+    background-color: #2ecc71;
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+footer{
+    background-color: aqua;
+    height: 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
